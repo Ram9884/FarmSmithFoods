@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FarmSmith Foods — Organic Food Crafted with a Mother's Care</title>
+  <meta name="description" content="FarmSmith Foods creates carefully crafted foods built around a mother's quest for transparency, food awareness, batch testing, and GI-tagged turmeric." />
+  <meta property="og:title" content="FarmSmith Foods — Organic Food Crafted with a Mother's Care" />
+  <meta property="og:description" content="GI-tagged, batch-tested turmeric. Know what's in your food." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="scroll-fix.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVIGATION ═══════════════════════ -->
+  <header class="site-nav" id="site-nav" role="banner">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="FarmSmith Foods — Home">
+        <img src="assets/images/farmsmith_circle_logo.png" alt="FarmSmith Foods Logo" class="nav-logo-img" width="44" height="44" />
+        <div class="logo-text-wrap">
+          <span class="logo-wordmark">FarmSmith</span>
+          <span class="logo-sub">FOODS</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="#hero">Home</a>
+        <a href="#why-farmsmith">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#traceability">Traceability</a>
+        <a href="#science">Science</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/?text=Hi%20FarmSmith%20Foods" target="_blank" rel="noopener" class="btn btn-ghost nav-wa-btn" id="nav-wa-btn">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp
+        </a>
+        <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-primary nav-cta" id="nav-shop-btn">
+          Shop on Amazon
+        </a>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <a href="#hero" class="mobile-nav-link">Home</a>
+      <a href="#why-farmsmith" class="mobile-nav-link">About Us</a>
+      <a href="#products" class="mobile-nav-link">Products</a>
+      <a href="#traceability" class="mobile-nav-link">Traceability</a>
+      <a href="#science" class="mobile-nav-link">Science</a>
+      <div class="mobile-cta-row">
+        <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-primary mobile-cta">Shop on Amazon</a>
+        <a href="https://wa.me/?text=Hi%20FarmSmith%20Foods" target="_blank" rel="noopener" class="btn btn-ghost mobile-cta">WhatsApp Us</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Mobile Quick Action Bar -->
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar">
+    <a href="https://wa.me/?text=Hi%20FarmSmith" target="_blank" rel="noopener" class="mobile-bar-wa">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="mobile-bar-shop">
+      Shop on Amazon →
+    </a>
+  </div>
+
+  <main>
+
+    <!-- ═══════════════════════ 01. HERO ═══════════════════════ -->
+    <section class="hero" id="hero" aria-labelledby="hero-headline">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero_turmeric.png"
+          alt="A ceramic bowl of GI-tagged turmeric powder with raw turmeric roots on a wooden surface"
+          class="hero-image"
+          fetchpriority="high"
+          width="1920"
+          height="1080"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text-block reveal">
+          <div class="hero-pills">
+            <span class="hero-pill">GI-Tagged</span>
+            <span class="hero-pill-sep">•</span>
+            <span class="hero-pill">Batch Tested</span>
+            <span class="hero-pill-sep">•</span>
+            <span class="hero-pill">Thoughtfully Sourced</span>
+          </div>
+
+          <h1 class="hero-headline" id="hero-headline">
+            A mother's question.<br />
+            <em>A better way to know<br />your food.</em>
+          </h1>
+
+          <p class="hero-body">
+            FarmSmith creates transparent, honest food built around awareness, batch testing, and verified regional sourcing — beginning with our GI-tagged turmeric.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-primary btn-large hero-primary-cta" id="hero-shop-btn">
+              Shop FarmSmith Turmeric →
+            </a>
+            <a href="#why-farmsmith" class="btn btn-ghost btn-large" id="hero-why-btn">
+              Why FarmSmith?
+            </a>
+          </div>
+
+          <div class="hero-trust-bar">
+            <span class="trust-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Available on Amazon India
+            </span>
+            <span class="trust-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Follow @farmsmithfoods
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 02. WHY FARMSMITH (UNCOMFORTABLE QUESTIONS) ═══════════════════════ -->
+    <section class="why-farmsmith" id="why-farmsmith" aria-labelledby="why-headline">
+      <div class="section-container">
+        <div class="section-header reveal text-center">
+          <span class="section-label">A Mother's Quest</span>
+          <h2 class="section-headline" id="why-headline">
+            We ask uncomfortable<br /><em>questions about food.</em>
+          </h2>
+          <p class="section-subtext">
+            Most brands ask families to trust them blindly with generic promises. FarmSmith started because one mother decided to ask the questions every family deserves answered.
+          </p>
+        </div>
+
+        <div class="questions-grid">
+          <div class="question-card reveal">
+            <span class="card-num">01</span>
+            <h3 class="card-title">Where did it actually come from?</h3>
+            <p class="card-body">
+              Mass-market spices are frequently blended from untraceable commercial lots. We source exclusively from certified GI-tagged growing regions with verified geographic origin.
+            </p>
+          </div>
+
+          <div class="question-card reveal">
+            <span class="card-num">02</span>
+            <h3 class="card-title">What happened before it reached us?</h3>
+            <p class="card-body">
+              Pesticide residues and heavy metals are rarely discussed on glossy food labels. We advocate for food pesticide awareness and test every production batch.
+            </p>
+          </div>
+
+          <div class="question-card reveal">
+            <span class="card-num">03</span>
+            <h3 class="card-title">Can we trust what's inside?</h3>
+            <p class="card-body">
+              We reject fillers, artificial coloring agents, lead chromate, and unverified health claims. What goes on our label is proven in independent laboratories.
+            </p>
+          </div>
+        </div>
+
+        <div class="why-banner reveal">
+          <p class="why-banner-text">
+            <strong>FarmSmith exists to make those answers easy to find.</strong><br />
+            No marketing gimmicks. Just honest food crafted with a mother's care.
+          </p>
+          <a href="#traceability" class="text-link">See how we trace our food →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 03. PRODUCT FEATURE SHOWCASE ═══════════════════════ -->
+    <section class="product-showcase" id="products" aria-labelledby="product-headline">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-label">Our First Product</span>
+          <h2 class="section-headline" id="product-headline">
+            Start with something simple.<br />
+            <em>Know what's in it.</em>
+          </h2>
+        </div>
+
+        <div class="product-grid">
+          <div class="product-media-col reveal">
+            <div class="product-image-wrap">
+              <img
+                src="assets/images/product_turmeric.png"
+                alt="FarmSmith GI-tagged turmeric packaging with raw turmeric roots and golden powder"
+                class="product-main-img"
+                loading="lazy"
+                width="900"
+                height="900"
+              />
+              <div class="product-tag-floating">GI-Tagged & Batch Tested</div>
+            </div>
+          </div>
+
+          <div class="product-info-col reveal">
+            <div class="product-badge-group">
+              <span class="badge">100% Pure Turmeric</span>
+              <span class="badge">GI-Tagged Origin</span>
+              <span class="badge">Lab Tested</span>
+            </div>
+
+            <h3 class="product-title">FarmSmith GI-Tagged Turmeric</h3>
+            <p class="product-subtitle">Haldi, the way it should be.</p>
+
+            <p class="product-lead-text">
+              Turmeric is used every single day in Indian kitchens, yet few know where it came from or what it has been subjected to. We chose turmeric as our first product to establish a new benchmark for spice transparency.
+            </p>
+
+            <!-- 4 Visual Product Cards -->
+            <div class="product-feature-cards">
+              <div class="feature-mini-card">
+                <span class="f-num">01</span>
+                <div>
+                  <h4>Know the Origin</h4>
+                  <p>Sourced from certified GI-tagged turmeric growing regions recognized for authentic characteristics.</p>
+                </div>
+              </div>
+
+              <div class="feature-mini-card">
+                <span class="f-num">02</span>
+                <div>
+                  <h4>Know the Batch</h4>
+                  <p>Every single production batch undergoes laboratory testing before reaching your kitchen.</p>
+                </div>
+              </div>
+
+              <div class="feature-mini-card">
+                <span class="f-num">03</span>
+                <div>
+                  <h4>Know What's Inside</h4>
+                  <p>100% pure turmeric powder. Zero artificial colors, zero added preservatives, zero lead chromate.</p>
+                </div>
+              </div>
+
+              <div class="feature-mini-card">
+                <span class="f-num">04</span>
+                <div>
+                  <h4>Know the Story</h4>
+                  <p>Born from a mother's refusal to feed her family unverified, anonymous food.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-buy-block">
+              <div class="buy-meta">
+                <span class="buy-meta-label">Available Route:</span>
+                <span class="buy-meta-val">Amazon India Official Store</span>
+              </div>
+              <div class="buy-actions">
+                <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-primary btn-large" id="product-amazon-btn">
+                  Shop on Amazon
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://wa.me/?text=Hi%20FarmSmith%2C%20I%20have%20a%20question%20about%20your%20Turmeric" target="_blank" rel="noopener" class="btn btn-ghost btn-large" id="product-wa-btn">
+                  Have questions? WhatsApp us →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 04. TRACEABILITY (FARM TO KITCHEN) ═══════════════════════ -->
+    <section class="traceability" id="traceability" aria-labelledby="traceability-headline">
+      <div class="section-container">
+        <div class="section-header reveal text-center">
+          <span class="section-label section-label--light">Trace the Food</span>
+          <h2 class="section-headline section-headline--light" id="traceability-headline">
+            From farm to <em>your kitchen.</em>
+          </h2>
+          <p class="section-subtext section-subtext--light">
+            We believe you should be able to trace every step your spice takes before it arrives in your home.
+          </p>
+        </div>
+
+        <div class="trace-flow">
+          <div class="trace-step reveal">
+            <div class="trace-number">01</div>
+            <h3 class="trace-title">Source</h3>
+            <p class="trace-desc">Single-origin turmeric roots selected from certified GI-tagged agricultural belts.</p>
+          </div>
+
+          <div class="trace-arrow" aria-hidden="true">→</div>
+
+          <div class="trace-step reveal">
+            <div class="trace-number">02</div>
+            <h3 class="trace-title">Process</h3>
+            <p class="trace-desc">Traditional sun-drying and controlled milling to preserve natural curcumin and aroma.</p>
+          </div>
+
+          <div class="trace-arrow" aria-hidden="true">→</div>
+
+          <div class="trace-step reveal">
+            <div class="trace-number">03</div>
+            <h3 class="trace-title">Test</h3>
+            <p class="trace-desc">Independent lab testing per batch for heavy metals, pesticides, and purity safety.</p>
+          </div>
+
+          <div class="trace-arrow" aria-hidden="true">→</div>
+
+          <div class="trace-step reveal">
+            <div class="trace-number">04</div>
+            <h3 class="trace-title">Pack</h3>
+            <p class="trace-desc">Hygienically sealed in protective pouches to lock in natural freshness and essential oils.</p>
+          </div>
+
+          <div class="trace-arrow" aria-hidden="true">→</div>
+
+          <div class="trace-step reveal">
+            <div class="trace-number">05</div>
+            <h3 class="trace-title">Your Table</h3>
+            <p class="trace-desc">Delivered to your doorstep with total peace of mind for your whole family.</p>
+          </div>
+        </div>
+
+        <!-- Educational GI Breakdown -->
+        <div class="gi-explain-box reveal">
+          <div class="gi-explain-content">
+            <span class="gi-badge-small">Educational Note</span>
+            <h3 class="gi-title">What does GI-Tagged mean?</h3>
+            <p class="gi-body">
+              A <strong>Geographical Indication (GI)</strong> tag is an official designation granted to products that possess specific qualities, reputation, or characteristics attributable to their geographic origin.
+            </p>
+            <p class="gi-body">
+              For turmeric, origin affects soil mineral composition, natural curcumin development, and traditional farming practices. It ensures you are receiving genuine regional turmeric — not generic unverified market stock.
+            </p>
+          </div>
+          <div class="gi-action">
+            <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-outline-light">Experience GI Turmeric →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 05. OUR SCIENCE & AWARENESS ═══════════════════════ -->
+    <section class="science" id="science" aria-labelledby="science-headline">
+      <div class="section-container">
+        <div class="science-grid">
+          <div class="science-media-col reveal">
+            <figure class="science-figure">
+              <img
+                src="assets/images/awareness_spices.png"
+                alt="Indian spices overhead editorial shot with turmeric roots, peppercorns, and cinnamon"
+                class="science-img"
+                loading="lazy"
+                width="800"
+                height="900"
+              />
+            </figure>
+          </div>
+
+          <div class="science-content-col reveal">
+            <span class="section-label">Food · Pesticides · Science</span>
+            <h2 class="section-headline" id="science-headline">
+              Food deserves<br /><em>better questions.</em>
+            </h2>
+            <p class="science-lead">
+              Our Instagram highlight <strong>SCIENCE</strong> exists because we believe food decisions should be guided by knowledge, not fear or vague health claims.
+            </p>
+
+            <div class="science-pillars">
+              <div class="pillar-item">
+                <h3 class="pillar-title">Batch Verification</h3>
+                <p class="pillar-desc">Why testing every batch is essential for household spices and pesticide safety.</p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title">Sourcing Integrity</h3>
+                <p class="pillar-desc">How geographical soil conditions directly influence spice purity and curcumin content.</p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title">Temperature Control</h3>
+                <p class="pillar-desc">Processing turmeric slowly without excess friction heat protects vital volatile oils.</p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title">Consumer Awareness</h3>
+                <p class="pillar-desc">Teaching families how to spot adulteration, read labels, and ask tough questions.</p>
+              </div>
+            </div>
+
+            <div class="science-cta-wrap">
+              <a href="https://www.instagram.com/farmsmithfoods" target="_blank" rel="noopener" class="btn btn-primary" id="science-ig-btn">
+                Explore Food Science on Instagram
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 06. OUR JOURNEY (TIMELINE) ═══════════════════════ -->
+    <section class="journey" id="journey" aria-labelledby="journey-headline">
+      <div class="section-container">
+        <div class="section-header reveal text-center">
+          <span class="section-label">Brand Philosophy</span>
+          <h2 class="section-headline" id="journey-headline">The FarmSmith Journey</h2>
+          <p class="section-subtext">
+            From a mother's question to a movement for food transparency.
+          </p>
+        </div>
+
+        <div class="timeline-wrap">
+          <div class="timeline-card reveal">
+            <div class="timeline-step-badge">01</div>
+            <h3 class="t-title">The Question</h3>
+            <p class="t-body">A mother questions what actually goes into the daily food served to her children — and realizes how hard it is to get honest, verified answers.</p>
+          </div>
+
+          <div class="timeline-card reveal">
+            <div class="timeline-step-badge">02</div>
+            <div class="t-title">The Search</div>
+            <p class="t-body">Uncovering supply chain gaps, lack of batch testing, and unverified claims across everyday Indian kitchen spices.</p>
+          </div>
+
+          <div class="timeline-card reveal">
+            <div class="timeline-step-badge">03</div>
+            <div class="t-title">The First Product</div>
+            <p class="t-body">Launching FarmSmith Turmeric — GI-tagged, batch-tested, and transparent from origin to packing.</p>
+          </div>
+
+          <div class="timeline-card reveal">
+            <div class="timeline-step-badge">04</div>
+            <div class="t-title">The Mission</div>
+            <p class="t-body">Building a community on Instagram around food awareness, pesticide education, and conscious choices for families.</p>
+          </div>
+
+          <div class="timeline-card reveal">
+            <div class="timeline-step-badge">05</div>
+            <div class="t-title">What's Next</div>
+            <p class="t-body">Expanding thoughtfully into more household food staples with the same motherly care and strict testing standards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 07. FOR KIDS & FAMILY ═══════════════════════ -->
+    <section class="for-kids" id="for-kids" aria-labelledby="kids-headline">
+      <div class="section-container">
+        <div class="kids-grid">
+          <div class="kids-content-col reveal">
+            <span class="section-label">For Kids & Family</span>
+            <h2 class="section-headline" id="kids-headline">
+              Crafted for the food<br /><em>our children eat.</em>
+            </h2>
+            <p class="kids-body">
+              Children consume what we place on the family table. FarmSmith was founded on a mother's refusal to compromise on child nutrition and food safety.
+            </p>
+            <p class="kids-body">
+              Our Instagram highlight <strong>FOR KIDS</strong> shares practical guides for parents on identifying clean ingredients, avoiding hidden chemical additives, and building healthy food habits early.
+            </p>
+            <div class="kids-checklist">
+              <div class="check-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green-deep)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Zero chemical fillers or artificial yellow dyes</span>
+              </div>
+              <div class="check-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green-deep)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Batch tested for lead chromate & heavy metal safety</span>
+              </div>
+              <div class="check-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--green-deep)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Safe for everyday family cooking & warm golden milk</span>
+              </div>
+            </div>
+            <a href="https://www.instagram.com/farmsmithfoods" target="_blank" rel="noopener" class="text-link">Explore For Kids on Instagram →</a>
+          </div>
+
+          <div class="kids-media-col reveal">
+            <figure class="kids-figure">
+              <img
+                src="assets/images/kids_food_education.png"
+                alt="Indian mother showing fresh natural ingredients to her child in a sunlit kitchen"
+                class="kids-img"
+                loading="lazy"
+                width="800"
+                height="900"
+              />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 08. USE IT EVERYDAY (RECIPES) ═══════════════════════ -->
+    <section class="recipes" id="recipes" aria-labelledby="recipes-headline">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-label">How To Use It</span>
+          <h2 class="section-headline" id="recipes-headline">
+            Thoughtful ways to use<br /><em>FarmSmith Turmeric.</em>
+          </h2>
+        </div>
+
+        <div class="recipes-grid">
+          <div class="recipe-card reveal">
+            <div class="recipe-image-wrap">
+              <img src="assets/images/recipe_golden_milk.png" alt="Warm Golden Milk Turmeric Latte in a ceramic mug" class="recipe-img" loading="lazy" />
+            </div>
+            <div class="recipe-content">
+              <span class="recipe-tag">Daily Ritual</span>
+              <h3 class="recipe-title">Golden Milk (Haldi Doodh)</h3>
+              <p class="recipe-desc">Warm milk, 1/2 tsp FarmSmith turmeric, crushed black pepper, and honey. A comforting night bedtime brew.</p>
+            </div>
+          </div>
+
+          <div class="recipe-card reveal">
+            <div class="recipe-image-wrap">
+              <img src="assets/images/hero_turmeric.png" alt="Pure turmeric powder for daily Indian cooking" class="recipe-img" loading="lazy" />
+            </div>
+            <div class="recipe-content">
+              <span class="recipe-tag">Everyday Cooking</span>
+              <h3 class="recipe-title">Authentic Indian Dal & Gravies</h3>
+              <p class="recipe-desc">Sauté with ghee or oil early in tempering to release its rich aroma, warm earthy flavor, and natural golden color.</p>
+            </div>
+          </div>
+
+          <div class="recipe-card reveal">
+            <div class="recipe-image-wrap">
+              <img src="assets/images/home_garden.png" alt="Fresh turmeric herbal morning tea" class="recipe-img" loading="lazy" />
+            </div>
+            <div class="recipe-content">
+              <span class="recipe-tag">Morning Wellness</span>
+              <h3 class="recipe-title">Morning Turmeric & Lemon Brew</h3>
+              <p class="recipe-desc">Warm water, fresh lemon juice, a pinch of FarmSmith turmeric, and raw honey for a clean morning start.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 09. SOCIAL PROOF & COMMUNITY ═══════════════════════ -->
+    <section class="social-proof" id="community" aria-labelledby="proof-headline">
+      <div class="section-container">
+        <div class="section-header reveal text-center">
+          <span class="section-label">Community & Trust</span>
+          <h2 class="section-headline" id="proof-headline">
+            Trusted by conscious families.
+          </h2>
+          <p class="section-subtext">
+            Join <strong>1,398+ conscious food lovers</strong> following the FarmSmith journey on Instagram.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Finally a brand that explains batch testing and GI origin instead of throwing generic '100% natural' claims at us. The quality is evident the moment you open the pouch.”
+            </p>
+            <span class="review-author">Deepa M. — Verified Amazon Customer</span>
+          </div>
+
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Knowing it's batch tested gives me complete confidence while cooking for my kids. You can smell the authentic earthy aroma right away.”
+            </p>
+            <span class="review-author">Ananya R. — Conscious Mother & Home Cook</span>
+          </div>
+
+          <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “The transparency around food and pesticides on their Instagram page led me to try their turmeric. It is far superior to standard commercial haldi.”
+            </p>
+            <span class="review-author">Vikram S. — Instagram Community Member</span>
+          </div>
+        </div>
+
+        <div class="ig-community-banner reveal">
+          <div class="ig-banner-info">
+            <span class="ig-handle">@farmsmithfoods</span>
+            <p>Food • Pesticides • Awareness • Batch Tested GI Turmeric</p>
+          </div>
+          <a href="https://www.instagram.com/farmsmithfoods" target="_blank" rel="noopener" class="btn btn-ghost" id="proof-ig-btn">
+            Follow on Instagram →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 10. WHAT'S NEXT (COMING SOON) ═══════════════════════ -->
+    <section class="coming-soon" id="coming-soon" aria-labelledby="coming-soon-headline">
+      <div class="section-container">
+        <div class="coming-soon-grid">
+          <div class="coming-soon-text reveal">
+            <span class="section-label section-label--light">The Future of FarmSmith</span>
+            <h2 class="section-headline section-headline--light" id="coming-soon-headline">
+              This is only<br /><em>the beginning.</em>
+            </h2>
+            <p class="coming-soon-body">
+              Turmeric is our first product. We are actively developing a wider range of essential household foods — each built on verified sourcing, batch testing, and motherly care.
+            </p>
+            <div class="coming-soon-actions">
+              <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-primary">Shop Turmeric Today</a>
+              <a href="https://www.instagram.com/farmsmithfoods" target="_blank" rel="noopener" class="btn btn-outline-light">Follow New Releases</a>
+            </div>
+          </div>
+
+          <div class="coming-soon-visual reveal" aria-hidden="true">
+            <div class="silhouette-grid">
+              <div class="silhouette s1"><span class="sil-label">Spices</span></div>
+              <div class="silhouette s2"><span class="sil-label">GI Turmeric</span></div>
+              <div class="silhouette s3"><span class="sil-label">Staples</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 11. FAQ SECTION ═══════════════════════ -->
+    <section class="faq" id="faq" aria-labelledby="faq-headline">
+      <div class="section-container">
+        <div class="section-header reveal text-center">
+          <span class="section-label">Questions & Answers</span>
+          <h2 class="section-headline" id="faq-headline">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-accordion-list">
+          <details class="faq-item reveal">
+            <summary class="faq-question">Where is FarmSmith turmeric sourced from?</summary>
+            <div class="faq-answer">
+              <p>FarmSmith turmeric is sourced from certified Geographical Indication (GI) tagged regional growing areas in India, selected specifically for authentic regional characteristics and natural quality.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">What does GI-Tagged actually mean?</summary>
+            <div class="faq-answer">
+              <p>A Geographical Indication (GI) tag identifies a product as originating from a specific geographical territory where a given quality, reputation, or characteristic is essentially attributable to its geographic origin.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Is every batch of turmeric tested?</summary>
+            <div class="faq-answer">
+              <p>Yes. Every single production batch is lab tested prior to packaging to ensure safety, purity, and freedom from artificial color additives or heavy metal adulterants.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Where can I buy FarmSmith Turmeric?</summary>
+            <div class="faq-answer">
+              <p>FarmSmith turmeric is available directly on Amazon India with fast home delivery. You can click the "Shop on Amazon" buttons across this website to visit our official store link.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Are more products coming soon?</summary>
+            <div class="faq-answer">
+              <p>Yes! We are carefully developing new household food products held to the exact same testing and transparency standards as our turmeric.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">How can I contact the FarmSmith team?</summary>
+            <div class="faq-answer">
+              <p>You can send us a direct message on Instagram (@farmsmithfoods) or reach out via WhatsApp using the contact links on this website.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 12. FINAL CONVERSION CTA ═══════════════════════ -->
+    <section class="final-cta" id="contact" aria-labelledby="final-cta-headline">
+      <div class="section-container text-center reveal">
+        <span class="section-label">Choose Transparency</span>
+        <h2 class="final-cta-headline" id="final-cta-headline">
+          Bring FarmSmith<br /><em>to your kitchen.</em>
+        </h2>
+        <p class="final-cta-body">
+          Discover our first product, join the food awareness movement, and follow the FarmSmith journey.
+        </p>
+        <div class="final-cta-actions">
+          <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener" class="btn btn-primary btn-large" id="final-amazon-btn">
+            Shop on Amazon →
+          </a>
+          <a href="https://wa.me/?text=Hi%20FarmSmith" target="_blank" rel="noopener" class="btn btn-ghost btn-large" id="final-wa-btn">
+            Talk to us on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="section-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-header">
+            <img src="assets/images/farmsmith_circle_logo.png" alt="FarmSmith Foods Logo" class="footer-logo-img" width="48" height="48" />
+            <div>
+              <span class="footer-wordmark">FarmSmith</span>
+              <span class="footer-sub">FOODS</span>
+            </div>
+          </div>
+          <p class="footer-tagline">Know what's in your food. Crafted with a mother's care.</p>
+        </div>
+
+        <div class="footer-nav-columns">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Navigation</h4>
+            <a href="#products">Products</a>
+            <a href="#why-farmsmith">Why FarmSmith</a>
+            <a href="#traceability">Traceability</a>
+            <a href="#science">Science</a>
+            <a href="#journey">Journey</a>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Highlights</h4>
+            <a href="#for-kids">For Kids</a>
+            <a href="#recipes">Recipes & Uses</a>
+            <a href="#community">Community</a>
+            <a href="#faq">FAQ</a>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Purchase & Connect</h4>
+            <a href="https://amzn.in/d/0acEmpXN" target="_blank" rel="noopener">Shop on Amazon</a>
+            <a href="https://www.instagram.com/farmsmithfoods" target="_blank" rel="noopener">Instagram (@farmsmithfoods)</a>
+            <a href="https://wa.me/?text=Hi%20FarmSmith" target="_blank" rel="noopener">WhatsApp Support</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 FarmSmith Foods. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span>•</span>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

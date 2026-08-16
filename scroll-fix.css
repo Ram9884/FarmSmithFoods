@@ -1,0 +1,5 @@
+/* ─── Exact scroll offset matching fixed 72px navbar height ─── */
+section,
+:target {
+  scroll-margin-top: 72px;
+}
